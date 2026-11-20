@@ -2,14 +2,22 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Spider-Man Profile</title>
+    <title>Spider-Man Details</title>
     <style>
-        body { font-family: Arial, sans-serif; max-width: 700px; margin: 40px auto; padding: 20px; line-height: 1.6; }
-        .card { border: 1px solid #ddd; border-radius: 8px; padding: 24px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+        body { font-family: Arial, sans-serif; max-width: 700px; margin: 40px auto; padding: 20px; line-height: 1.6; background: #f8fafc; }
+        nav { background: #1e293b; padding: 12px 18px; border-radius: 8px; margin-bottom: 20px; }
+        nav a { color: #ffffff; text-decoration: none; margin-right: 20px; font-weight: bold; }
+        nav a.active, nav a:hover { color: #38bdf8; text-decoration: underline; }
+        .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 24px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
         img { display: block; margin-bottom: 16px; border-radius: 12px; object-fit: contain; }
     </style>
 </head>
 <body>
+    <nav>
+        <a href="index.html">My Info</a>
+        <a href="index.html#my-details">My Details</a>
+        <a href="spiderman.html" class="active">Spider-Man Details</a>
+    </nav>
     <div class="card">
         <h1>Spider-Man Details</h1>
         <img src="spider-man-3-logo.svg" alt="Spider-Man Image" width="160" height="160">

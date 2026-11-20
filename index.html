@@ -4,25 +4,29 @@
     <meta charset="UTF-8">
     <title>Student Profile - Chonchanun</title>
     <style>
-        body { font-family: Arial, sans-serif; max-width: 700px; margin: 40px auto; padding: 20px; line-height: 1.6; }
+        body { font-family: Arial, sans-serif; max-width: 700px; margin: 40px auto; padding: 20px; line-height: 1.6; background: #f8fafc; }
         nav { background: #1e293b; padding: 12px 18px; border-radius: 8px; margin-bottom: 20px; }
         nav a { color: #ffffff; text-decoration: none; margin-right: 20px; font-weight: bold; }
-        nav a:hover { text-decoration: underline; }
-        .card { border: 1px solid #ddd; border-radius: 8px; padding: 24px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+        nav a.active, nav a:hover { color: #38bdf8; text-decoration: underline; }
+        .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 24px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); margin-bottom: 20px; }
         img { display: block; margin-bottom: 16px; border-radius: 12px; object-fit: contain; }
     </style>
 </head>
 <body>
     <nav>
-        <a href="#">My Details (Chonchanun)</a>
-        <a href="#">Spider-Man Details</a>
+        <a href="index.html" class="active">My Info</a>
+        <a href="index.html#my-details">My Details</a>
+        <a href="spiderman.html">Spider-Man Details</a>
     </nav>
-    <div class="card">
-        <h1>Personal Information & Details</h1>
+    <div class="card" id="my-info">
+        <h1>Personal Information</h1>
         <img src="profile-default.svg" alt="Chonchanun Profile Image" width="160" height="160">
         <p><strong>Name:</strong> Chonchanun</p>
         <p><strong>Student ID:</strong> 662115007</p>
         <p><strong>Course:</strong> SE 234 Basic Dev Ops</p>
+    </div>
+    <div class="card" id="my-details">
+        <h2>My Details</h2>
         <p><strong>Email:</strong> augunza0927@gmail.com</p>
         <p><strong>Major:</strong> Software Engineering (CAMT, Chiang Mai University)</p>
         <p><strong>Interests:</strong> DevOps, Version Control (Git), Full-Stack Development</p>
